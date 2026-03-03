@@ -20,7 +20,6 @@ def main():
     if txt.lower() == 'exit':
         os.system('taskkill /f /im ollama.exe >nul 2>&1')
         return
-
     historial.append({'role': rl, 'content': txt})
 
     stream = chat(
