@@ -7,7 +7,7 @@ rl = 'user'
 instructions = {
     'role': 'system',
     'language': 'es',
-    'content': 'Si el contexto del texto que recibes es una duda, responde "1"; si es una orden responde "2";si no sabes que es responde "3"'
+    'content': ''
 }
 
 historial= [instructions]
@@ -20,6 +20,7 @@ def main():
     if txt.lower() == 'exit':
         os.system('taskkill /f /im ollama.exe >nul 2>&1')
         return
+
     historial.append({'role': rl, 'content': txt})
 
     stream = chat(
