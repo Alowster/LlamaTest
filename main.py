@@ -9,7 +9,6 @@ instructions = {
     'language': 'es',
     'content': ''
 }
-
 historial= [instructions]
 
 def main():
